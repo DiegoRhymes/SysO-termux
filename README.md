@@ -1,0 +1,2 @@
+# SysO-Termux
+Script termux
